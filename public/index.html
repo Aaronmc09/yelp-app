@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Restaurant Finder</h1>
+      <form id="search-form">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Enter a city (e.g. San Francisco)"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+      <div id="location-tooltip" hidden></div>
+      <div id="sort-controls" hidden>
+        <label>Sort by:</label>
+        <select id="sort-select">
+          <option value="default">Default</option>
+          <option value="rating-desc">Rating (high to low)</option>
+          <option value="rating-asc">Rating (low to high)</option>
+          <option value="distance-asc">Distance (nearest)</option>
+          <option value="distance-desc">Distance (farthest)</option>
+        </select>
+      </div>
+      <div id="status"></div>
+      <ul id="results"></ul>
+    </div>
+    <div id="modal" class="modal" hidden>
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
